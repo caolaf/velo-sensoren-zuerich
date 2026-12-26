@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+message: "Wenn du diese Software oder Auswertung verwendest, zitiere sie bitte wie folgt."
+title: "Velo-Sensoren Zürich – Betriebsstatus der automatischen Velozählstellen"
+type: software
+authors:
+  - given-names: "Christoph"
+    family-names: "Graf"
+    orcid: "https://orcid.org/0000-0003-4243-9436"
+abstract: >-
+  Jupyter-Notebook zur Auswertung des Betriebsstatus der automatischen
+  Velo-Zählstellen der Stadt Zürich, getrennt nach Fahrtrichtung. Ein Sensor
+  gilt an einem Tag als funktionsunfähig, wenn er laut Standortliste aktiv ist,
+  aber keine Daten oder weniger als 1 % seines mittleren Tagesvolumens liefert.
+repository-code: "https://github.com/caolaf/velo-sensoren-zuerich"
+license: MIT
+keywords:
+  - Open Data
+  - Zürich
+  - Velo
+  - Verkehrszählung
+  - Jupyter
+version: "1.0.0"
+date-released: "2026-12-26"

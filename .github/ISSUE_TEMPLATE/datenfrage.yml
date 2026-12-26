@@ -1,0 +1,23 @@
+name: Frage zu den Daten oder zur Beurteilung
+description: Ein Sensor wird deiner Meinung nach falsch beurteilt oder die Daten wirken auffällig.
+labels: ["daten", "question"]
+body:
+  - type: input
+    id: sensor
+    attributes:
+      label: Sensor-ID (FK_STANDORT) und Richtung
+      placeholder: "z. B. 1234 / IN"
+    validations:
+      required: true
+  - type: input
+    id: zeitraum
+    attributes:
+      label: Betroffener Zeitraum
+      placeholder: "z. B. 01.03.2026 – 15.03.2026"
+  - type: textarea
+    id: frage
+    attributes:
+      label: Was fällt dir auf?
+      description: Beschreibe, wie der Sensor im Notebook eingestuft wird und warum du das für unzutreffend hältst.
+    validations:
+      required: true

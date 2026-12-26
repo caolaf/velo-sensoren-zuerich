@@ -1,0 +1,20 @@
+name: Idee oder Verbesserungsvorschlag
+description: Eine Erweiterung oder eine andere Auswertung vorschlagen.
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: idee
+    attributes:
+      label: Was soll das Notebook zusätzlich können?
+    validations:
+      required: true
+  - type: textarea
+    id: nutzen
+    attributes:
+      label: Wozu wäre das nützlich?
+      description: Welche Frage möchtest du damit beantworten?
+  - type: textarea
+    id: alternativen
+    attributes:
+      label: Alternativen
+      description: Gibt es Workarounds oder andere Lösungsansätze, die du dir überlegt hast?
