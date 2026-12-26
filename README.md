@@ -29,6 +29,7 @@ Das mittlere Tagesvolumen wird pro Sensor und Richtung über die Tage mit Velos 
 |---|---|
 | Standorte und Sensoren | Geoportal Stadt Zürich: *Standorte der automatischen Fuss- und Velozählungen* (WFS, GeoJSON, `view_eco_standorte`) |
 | Verkehrszählungen | Open Data Zürich: *Verkehrszählungen – Werte Fussgänger und Velo* (`<JAHR>_verkehrszaehlungen_werte_fussgaenger_velo.csv`, Viertelstundenwerte) |
+| Weitere Infos | https://data.stadt-zuerich.ch/dataset/geo_standorte_der_automatischen_fuss__und_velozaehlungen |
 
 Bitte die Nutzungsbedingungen der Datenquellen beachten. Die Rohdaten sind nicht Teil dieses Repositories, das Notebook lädt sie beim Ausführen selbst herunter.
 
