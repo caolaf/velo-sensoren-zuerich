@@ -32,6 +32,8 @@ Das mittlere Tagesvolumen wird pro Sensor und Richtung über die Tage mit Velos 
 
 Bitte die Nutzungsbedingungen der Datenquellen beachten. Die Rohdaten sind nicht Teil dieses Repositories, das Notebook lädt sie beim Ausführen selbst herunter.
 
+Bitte nehmt Rücksicht auf die Datenquelle. Der Cache im Notebook verhindert unnötige Downloads - und kann, abhängig von euerer Nutzung, recht umfangreich werden.
+
 ## Voraussetzungen
 
 - Python 3.10 oder neuer
