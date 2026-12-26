@@ -2,7 +2,7 @@
 
 Jupyter-Notebook, das für die automatischen Velo-Zählstellen der Stadt Zürich auswertet, **an welchen Tagen ein Sensor laut Standortliste hätte zählen sollen, aber ausgefallen ist**. Die Beurteilung erfolgt getrennt für jede Fahrtrichtung (`IN` / `OUT`).
 
-<!-- Optional: Vorschaubild der Heatmap einfügen, z. B. ![Heatmap](docs/heatmap.png) -->
+Vorschaubild aus dem Notebook zur Ausfallrate der Sensoren im 2026: ![Anteil ausgefallener Sensoren im Verlauf des 2026 von ca. 5% anfangs Jahr bis ca. 20% gegen Jahresende](docs/Funktionsunfaehige_Messrichtungen_2026-12-26.png)
 
 ## Was wird ausgewertet?
 
