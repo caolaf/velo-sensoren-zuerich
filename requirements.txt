@@ -1,1 +1,5 @@
-pandas, numpy, matplotlib, requests, jupyter
+pandas>=1.5
+numpy>=1.23
+matplotlib>=3.5
+requests>=2.28
+jupyter
